@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LabourBridge | Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="home">
+  <header class="lb-header">
+    <div class="lb-container lb-header-inner">
+      <div class="lb-logo">LabourBridge</div>
+      <nav class="lb-nav">
+        <a href="index.html" class="active">Home</a>
+        <a href="how-it-works.html">How it works</a>
+        <a href="worker-login.html">Worker</a>
+        <a href="provider-login.html">Job Provider</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="lb-main home-main">
+    <div class="lb-container">
+      <section class="home-hero">
+        <h1>Daily wage work, without daily uncertainty.</h1>
+        <p>
+          LabourBridge connects skilled workers and job providers in cities,
+          making it easy to find nearby work and trusted workers with clear wages.
+        </p>
+      </section>
+
+      <section class="home-selection">
+        <div class="role-card-wrapper">
+          <a href="worker-register.html" class="role-card">
+            <div class="role-card-label">I’m a</div>
+            <h2>Worker</h2>
+            <p>Discover nearby jobs that match your skills, see wages, distance and apply in one click.</p>
+            <span class="role-card-cta">Get started as Worker →</span>
+          </a>
+
+          <a href="provider-register.html" class="role-card">
+            <div class="role-card-label">I’m a</div>
+            <h2>Job Provider</h2>
+            <p>Post work, find experienced workers, review profiles and send direct work requests.</p>
+            <span class="role-card-cta">Get started as Provider →</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="lb-footer">
+    <div class="lb-container">
+      <p>&copy; <span id="year"></span> LabourBridge. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="lb-toast hidden"></div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

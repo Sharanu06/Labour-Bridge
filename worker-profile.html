@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LabourBridge | Worker Profile</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="worker-profile">
+  <header class="lb-header">
+    <div class="lb-container lb-header-inner">
+      <div class="lb-logo">LabourBridge</div>
+      <nav class="lb-nav">
+        <a href="index.html">Home</a>
+        <a href="how-it-works.html">How it works</a>
+        <a href="worker-dashboard.html">Jobs</a>
+        <a href="worker-profile.html" class="active">Profile</a>
+        <span id="workerProfileWelcome" class="nav-user"></span>
+        <button id="logoutBtn" class="lb-btn tertiary small">Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="lb-main">
+    <div class="lb-container profile-layout">
+      <section class="profile-card">
+        <h1>Worker profile</h1>
+        <p class="profile-subtitle">
+          Keep your skills and location up to date to get better, closer job matches.
+        </p>
+
+        <div id="workerProfileSummary" class="profile-summary">
+          <!-- Filled by JS -->
+        </div>
+      </section>
+
+      <section class="profile-card">
+        <h2>Skills</h2>
+        <form id="workerSkillsForm" class="lb-form">
+          <label>
+            Skills you can work on
+            <select id="skillsSelect" multiple size="6">
+              <option value="masonry">Masonry</option>
+              <option value="carpentry">Carpentry</option>
+              <option value="plumbing">Plumbing</option>
+              <option value="electrician">Electrician</option>
+              <option value="painting">Painting</option>
+              <option value="general-labour">General labour</option>
+            </select>
+            <small>Use Ctrl (Windows) or Cmd (Mac) to select more than one.</small>
+          </label>
+          <button type="submit" class="lb-btn primary">Update skills</button>
+        </form>
+      </section>
+
+      <section class="profile-card">
+        <h2>Location</h2>
+        <p class="profile-subtitle">
+          Your current location helps us sort jobs by distance.
+        </p>
+        <form id="workerLocationForm" class="lb-form">
+          <label>
+            Area / City
+            <input type="text" id="workerLocationText" placeholder="e.g., Whitefield, Bengaluru" />
+          </label>
+          <div class="location-actions">
+            <button type="button" id="workerUseLocationBtn" class="lb-btn secondary">
+              Use my current location
+            </button>
+            <button type="submit" class="lb-btn primary">
+              Save location
+            </button>
+          </div>
+          <p id="workerLocationInfo" class="location-info"></p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="lb-footer">
+    <div class="lb-container">
+      <p>&copy; <span id="year"></span> LabourBridge.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="lb-toast hidden"></div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

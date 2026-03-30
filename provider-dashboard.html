@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LabourBridge | Provider Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="provider-dashboard">
+  <header class="lb-header">
+    <div class="lb-container lb-header-inner">
+      <div class="lb-logo">LabourBridge</div>
+      <nav class="lb-nav">
+        <a href="index.html">Home</a>
+        <a href="how-it-works.html">How it works</a>
+        <a href="provider-dashboard.html" class="active">Dashboard</a>
+        <span id="providerWelcome" class="nav-user"></span>
+        <button id="logoutBtn" class="lb-btn tertiary small">Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="lb-main">
+    <div class="lb-container grid-2">
+      <section class="dashboard-card">
+        <h1>Post work</h1>
+        <p class="subtitle">
+          Share details of the work, wages and location. Workers nearby will see it in their list.
+        </p>
+
+        <form id="jobForm" class="lb-form">
+          <label>
+            Job title
+            <input type="text" name="title" required />
+          </label>
+          <label>
+            Work description
+            <textarea name="description" rows="3" required></textarea>
+          </label>
+          <label>
+            Required skill
+            <select name="skill" required>
+              <option value="">Select skill</option>
+              <option value="masonry">Masonry</option>
+              <option value="carpentry">Carpentry</option>
+              <option value="plumbing">Plumbing</option>
+              <option value="electrician">Electrician</option>
+              <option value="painting">Painting</option>
+              <option value="general-labour">General labour</option>
+            </select>
+          </label>
+          <label>
+            Expected wages (per day)
+            <input type="number" name="wage" min="0" required />
+          </label>
+          <label>
+            Work location (area / city)
+            <input type="text" name="location" placeholder="e.g., Koramangala, Bengaluru" required />
+          </label>
+          <div class="location-actions">
+            <button type="button" id="jobUseLocationBtn" class="lb-btn secondary">
+              Use my current location for this job
+            </button>
+          </div>
+          <input type="hidden" name="lat" />
+          <input type="hidden" name="lng" />
+          <button type="submit" class="lb-btn primary">Publish job</button>
+        </form>
+
+        <div class="mt-2">
+          <h2>Your jobs</h2>
+          <select id="providerJobSelect">
+            <option value="">Select a job to send worker requests</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="dashboard-card">
+        <h1>Available workers</h1>
+        <p class="subtitle">
+          Filter workers by skill and area. Send direct work requests from here.
+        </p>
+
+        <div class="search-input-wrapper narrow">
+          <input
+            type="text"
+            id="workerSearchInput"
+            placeholder="Search workers by skill, name or area"
+          />
+          <button type="button" id="workerVoiceBtn" class="icon-btn" title="Voice search">
+            🎤
+          </button>
+        </div>
+
+        <div id="workersList" class="card-list">
+          <!-- Workers injected here -->
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Worker View Modal -->
+  <div id="workerModalBackdrop" class="modal-backdrop hidden">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="workerModalTitle">Worker details</h2>
+        <button id="workerModalClose" class="icon-btn">✕</button>
+      </div>
+      <div id="workerModalBody" class="modal-body">
+        <!-- Filled by JS -->
+      </div>
+      <div class="modal-footer">
+        <button id="workerModalRequestBtn" class="lb-btn primary">
+          Request this worker
+        </button>
+        <button id="workerModalCancelBtn" class="lb-btn tertiary">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="lb-toast hidden"></div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

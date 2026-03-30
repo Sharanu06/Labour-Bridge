@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LabourBridge | How it works</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="how-it-works">
+  <header class="lb-header">
+    <div class="lb-container lb-header-inner">
+      <div class="lb-logo">LabourBridge</div>
+      <nav class="lb-nav">
+        <a href="index.html">Home</a>
+        <a href="how-it-works.html" class="active">How it works</a>
+        <a href="worker-login.html">Worker</a>
+        <a href="provider-login.html">Job Provider</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="lb-main">
+    <div class="lb-container">
+      <section class="page-header">
+        <h1>How LabourBridge works</h1>
+        <p>Simple, transparent steps to connect workers and job providers.</p>
+      </section>
+
+      <section class="steps-grid">
+        <article class="step-card">
+          <h2>1. Create your profile</h2>
+          <p>
+            Workers register with basic details, skills and experience. Job providers register with their
+            organisation details and typical work locations.
+          </p>
+        </article>
+
+        <article class="step-card">
+          <h2>2. Allow location access</h2>
+          <p>
+            With your permission, LabourBridge uses your current location to show jobs and workers closest to you.
+            If you prefer, you can also set your location manually.
+          </p>
+        </article>
+
+        <article class="step-card">
+          <h2>3. Smart matching</h2>
+          <p>
+            Workers see a list of available jobs sorted by distance and matching skills. Job providers see workers
+            filtered by skill, rating and area.
+          </p>
+        </article>
+
+        <article class="step-card">
+          <h2>4. View full details</h2>
+          <p>
+            Before deciding, both sides can open a detailed view in a pop-up: work description, wages, timings,
+            location, experience, ratings and distance.
+          </p>
+        </article>
+
+        <article class="step-card">
+          <h2>5. One-click connect</h2>
+          <p>
+            Workers apply to jobs with one click. Job providers can send direct work requests to specific workers
+            based on their profile and rating.
+          </p>
+        </article>
+
+        <article class="step-card">
+          <h2>6. Notifications & follow up</h2>
+          <p>
+            Workers receive notifications when a provider requests them. They can accept or reject work clearly,
+            and providers get clarity quickly.
+          </p>
+        </article>
+      </section>
+
+      <section class="cta-bar">
+        <div class="cta-text">
+          <h2>Ready to try LabourBridge?</h2>
+          <p>Start as a worker or job provider in under a minute.</p>
+        </div>
+        <div class="cta-actions">
+          <a href="worker-register.html" class="lb-btn primary">Get started as Worker</a>
+          <a href="provider-register.html" class="lb-btn secondary">Get started as Provider</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="lb-footer">
+    <div class="lb-container">
+      <p>&copy; <span id="year"></span> LabourBridge. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="lb-toast hidden"></div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

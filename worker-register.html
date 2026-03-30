@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LabourBridge | Worker Registration</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="worker-register">
+  <header class="lb-header">
+    <div class="lb-container lb-header-inner">
+      <div class="lb-logo">LabourBridge</div>
+      <nav class="lb-nav">
+        <a href="index.html">Home</a>
+        <a href="how-it-works.html">How it works</a>
+        <a href="worker-login.html" class="active">Worker</a>
+        <a href="provider-login.html">Job Provider</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="lb-main auth-main">
+    <div class="lb-container auth-container">
+      <section class="auth-box">
+        <h1>Create worker account</h1>
+        <p class="auth-subtitle">Register once to see nearby work based on your skills.</p>
+
+        <form id="workerRegisterForm" class="lb-form">
+         <label>
+  Full name
+  <input type="text" name="name" required />
+</label>
+
+<label>
+  Email
+  <input type="email" name="email" required />
+</label>
+
+<label>
+  Mobile Number
+  <input type="tel" name="phone" pattern="[0-9]{10}" maxlength="10" placeholder="Enter 10-digit mobile number" required />
+</label>
+
+<label>
+  Password
+  <input type="password" name="password" required />
+</label>
+
+<label>
+  Area / City
+  <input type="text" name="location" placeholder="e.g., Whitefield, Bengaluru" required />
+</label>
+
+<label>
+  Experience (years)
+  <input type="number" name="experience" min="0" step="0.5" required />
+</label>
+
+          <label>
+            Skills
+            <select name="skills" multiple size="5">
+              <option value="masonry">Masonry</option>
+              <option value="carpentry">Carpentry</option>
+              <option value="plumbing">Plumbing</option>
+              <option value="electrician">Electrician</option>
+              <option value="painting">Painting</option>
+              <option value="general-labour">General labour</option>
+            </select>
+            <small>Use Ctrl (Windows) or Cmd (Mac) to select multiple.</small>
+          </label>
+
+          <button type="submit" class="lb-btn primary full-width">Register as Worker</button>
+        </form>
+
+        <p class="auth-switch">
+          Already have an account?
+          <a href="worker-login.html">Login here</a>
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="lb-footer">
+    <div class="lb-container">
+      <p>&copy; <span id="year"></span> LabourBridge.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="lb-toast hidden"></div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

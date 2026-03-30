@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LabourBridge | Worker Login</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="worker-login">
+  <header class="lb-header">
+    <div class="lb-container lb-header-inner">
+      <div class="lb-logo">LabourBridge</div>
+      <nav class="lb-nav">
+        <a href="index.html">Home</a>
+        <a href="how-it-works.html">How it works</a>
+        <a href="worker-login.html" class="active">Worker</a>
+        <a href="provider-login.html">Job Provider</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="lb-main auth-main">
+    <div class="lb-container auth-container">
+      <section class="auth-box">
+        <h1>Worker login</h1>
+        <p class="auth-subtitle">Login to see nearby available jobs.</p>
+
+        <form id="workerLoginForm" class="lb-form">
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Password
+            <input type="password" name="password" required />
+          </label>
+          <button type="submit" class="lb-btn primary full-width">Login</button>
+        </form>
+
+        <p class="auth-switch">
+          New to LabourBridge?
+          <a href="worker-register.html">Register as Worker</a>
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="lb-footer">
+    <div class="lb-container">
+      <p>&copy; <span id="year"></span> LabourBridge.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="lb-toast hidden"></div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

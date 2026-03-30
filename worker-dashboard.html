@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LabourBridge | Worker Jobs</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="worker-dashboard">
+  <header class="lb-header">
+    <div class="lb-container lb-header-inner">
+      <div class="lb-logo">LabourBridge</div>
+      <nav class="lb-nav">
+        <a href="index.html">Home</a>
+        <a href="how-it-works.html">How it works</a>
+        <a href="worker-dashboard.html" class="active">Jobs</a>
+        <a href="worker-profile.html">Profile</a>
+        <span id="workerWelcome" class="nav-user"></span>
+        <button id="notificationBell" class="icon-btn" title="Notifications">
+          🔔 <span id="notificationCount" class="badge hidden">0</span>
+        </button>
+        <button id="logoutBtn" class="lb-btn tertiary small">Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="lb-main">
+    <div class="lb-container">
+      <section class="page-header compact">
+        <h1>Available jobs</h1>
+        <p>Jobs are sorted by how close they are to your current location and skills.</p>
+      </section>
+
+      <section class="jobs-search-bar">
+        <div class="search-input-wrapper">
+          <input
+            type="text"
+            id="jobSearchInput"
+            placeholder="Search jobs by skill, location or title"
+          />
+          <button type="button" id="jobVoiceBtn" class="icon-btn" title="Voice search">
+            🎤
+          </button>
+        </div>
+      </section>
+
+      <section class="jobs-list-section">
+        <div id="jobsList" class="card-list">
+          <!-- Jobs injected by JS -->
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Notifications Panel -->
+  <div id="notificationPanel" class="lb-notification-panel hidden">
+    <div class="panel-header">
+      <h2>Notifications</h2>
+      <button id="closeNotificationPanel" class="icon-btn">✕</button>
+    </div>
+    <div id="notificationList" class="panel-body"></div>
+  </div>
+
+  <!-- Job View Modal -->
+  <div id="jobModalBackdrop" class="modal-backdrop hidden">
+    <div class="modal">
+      <div class="modal-header">
+        <h2 id="jobModalTitle">Job details</h2>
+        <button id="jobModalClose" class="icon-btn">✕</button>
+      </div>
+      <div id="jobModalBody" class="modal-body">
+        <!-- Filled by JS -->
+      </div>
+      <div class="modal-footer">
+        <button id="jobModalApplyBtn" class="lb-btn primary">Apply for this job</button>
+        <button id="jobModalCancelBtn" class="lb-btn tertiary">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="lb-toast hidden"></div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
